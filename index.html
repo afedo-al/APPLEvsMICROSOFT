@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="app.css">
+    <title>Apple vs Microsoft: ¡La Guerra del Escritorio!</title>
+</head>
+<body>
+    <section id="start-screen">
+        <h1>Apple vs Microsoft: ¡La Guerra del Escritorio!</h1>
+        <p>
+            Eres Microsoft escapando del malvado logo de Apple.   
+            ¡Corre, personaliza y sobrevive al ataque tecnológico!  
+            Demostremos juntos que Windows sigue vivo. 
+        </p>
+        <button id="start-button">Entrar al Juego</button>
+    </section>
+
+    <section id="game-screen">
+        <header>
+            <h1>Apple vs Microsoft: ¡La Guerra del Escritorio!</h1>
+            <p>Usa las flechas del teclado para moverte y evita ser atrapado.</p>
+        </header>
+
+        <main id="main-container">
+            <div id="game-area">
+                <div id="player" class="character"></div>
+                <div id="apple" class="character"></div>
+            </div>
+
+            <aside id="config-panel">
+                <h2>⚙️ Configuración</h2>
+
+                <div class="config-item">
+                    <label for="playerSpeedControl">Velocidad del jugador:</label>
+                    <input type="range" id="playerSpeedControl" min="10" max="100" value="20">
+                </div>
+
+                <div class="config-item">
+                    <label for="appleSpeedControl">Velocidad del enemigo (Apple):</label>
+                    <input type="range" id="appleSpeedControl" min="0.5" max="5" step="0.5" value="1">
+                </div>
+
+                <div class="config-item">
+                    <label for="backgroundColorControl">Color de fondo:</label>
+                    <input type="color" id="backgroundColorControl" value="#ffffff">
+                </div>
+
+                <div class="config-item">
+                    <button id="gameControlButton">Iniciar</button>
+                </div>
+            </aside>
+        </main>
+
+        <footer>
+            <p>Desarrollado por Alfredo J Cruz Miss © 2025</p>
+        </footer>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
